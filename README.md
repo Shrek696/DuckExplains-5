@@ -85,6 +85,8 @@ In any modern browser. Nothing to download.
   clone, green squares and secrets
 - [Part 4](https://shrek696.github.io/DuckExplains-4/): Pages, Projects, push
   and pull, conflicts and Actions
+- [Part 6](https://shrek696.github.io/DuckExplains-6/): terminal, localhost, API,
+  error and deploy
 
 ---
 
