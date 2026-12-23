@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck, the box and the # sign
+  3. Home button   the way back to the start page
+  4. Card 1        This # is magic
+  5. Card 2        Markdown = easy signs for pretty text
+  6. Card 3        Try the signs
+  7. Card 4        Type it or see it?
+  8. Card 5        How do you make a word bold?
+  9. Card 6        Markdown = easy signs for pretty text
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change "Try the signs" and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="What is Markdown? Tap the magic sign and find out in about 30 seconds.">
+  <meta name="theme-color" content="#000000">
+  <title>What is Markdown?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <g id="box-back">
+      <path class="box-inside" d="M72 204H328L360 246H40Z"/>
+      <path class="box-edge" d="M72 204H328L334 212H66Z"/>
+    </g>
+    <g id="box-front">
+      <path class="box-side" d="M40 240H360V366Q360 380 346 380H54Q40 380 40 366Z"/>
+      <path d="M40 336C130 356 270 356 360 336V366Q360 380 346 380H54Q40 380 40 366Z" fill="#000" opacity=".17"/>
+      <path class="box-edge" d="M34 240H366V252H34Z"/>
+      <path d="M130 278L272 272L275 338L133 344Z" fill="#fff"/>
+    </g>
+    <g id="box-lid">
+      <path class="box-edge" d="M72 200H328L372 238H28Z"/>
+      <path class="box-side" d="M28 238H372V268Q372 274 366 274H34Q28 274 28 268Z"/>
+      <path d="M28 262H372V268Q372 274 366 274H34Q28 274 28 268Z" fill="#000" opacity=".17"/>
+      <path d="M176 200H224L230 238V274H170V238Z" fill="#fff" opacity=".55"/>
+    </g>
+    <clipPath id="box-walls"><path d="M-400 -600H800V374H-400Z"/></clipPath>
+
+    <symbol id="hash" viewBox="0 0 100 100">
+      <path d="M42 12L30 88M72 12L60 88M16 36H88M12 64H84" fill="none" stroke="var(--hash, #fff)" stroke-width="15" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: what is Markdown?">
+
+  <section id="card-1">
+    <h1>This # is magic</h1>
+    <button id="magic-sign" class="scene-button" aria-label="Tap the # sign">
+      <svg class="scene" viewBox="0 0 400 390" aria-hidden="true">
+        <g class="main-sign"><use href="#hash" x="0" y="0" width="210" height="210"/></g>
+        <g class="hopper"><use href="#duck" x="196" y="6" width="204" height="201"/></g>
+        <text class="growing-word" x="200" y="350">Duck</text>
+      </svg>
+    </button>
+    <p aria-live="polite">Tap it</p>
+  </section>
+
+  <section id="card-2">
+    <h2><span translate="no">Markdown</span> = easy signs for pretty text</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <path d="M40 24H360V316L300 376H40Z" fill="#fff"/>
+      <path d="M360 316H300V376Z" fill="#b9bcc4"/>
+      <circle cx="200" cy="30" r="18" fill="#ff4438"/>
+      <g class="boring-text">
+        <text x="72" y="104">Duck game</text>
+        <text x="72" y="164">Very fun</text>
+        <text x="72" y="224">Jump</text>
+        <text x="72" y="284">Swim</text>
+      </g>
+      <g class="pretty-text">
+        <text class="note-title" x="70" y="112">Duck game</text>
+        <path d="M72 132H328" stroke="#b59cff" stroke-width="8" stroke-linecap="round"/>
+        <text class="note-bold" x="72" y="182">Very fun</text>
+        <circle cx="82" cy="231" r="8"/>
+        <text x="104" y="242">Jump</text>
+        <circle cx="82" cy="283" r="8"/>
+        <text x="104" y="294">Swim</text>
+        <g class="hopper"><use href="#duck" x="186" y="176" width="164" height="161"/></g>
+      </g>
+    </svg>
+    <button id="pretty-button">Make it pretty</button>
+    <p class="quiet" aria-live="polite"></p>
+  </section>
+
+  <section id="card-3">
+    <h2>Try the signs</h2>
+    <div class="big-paper">
+      <strong translate="no">Markdown</strong>
+      <button class="paper-line"><span class="sign"># Duck</span><b class="big-title">Duck</b></button>
+      <button class="paper-line"><span class="sign">**Duck**</span><b class="bold-word">Duck</b></button>
+      <button class="paper-line"><span class="sign">- Duck</span><b class="list-word">Duck</b></button>
+    </div>
+    <p aria-live="polite">Tap the lines</p>
+  </section>
+
+  <section id="card-4">
+    <h2>Type it or see it?</h2>
+    <svg class="scene" viewBox="10 20 620 386" aria-hidden="true">
+      <g class="empty-window">
+        <rect x="90" y="30" width="460" height="360" rx="34" fill="#24262d"/>
+        <text class="window-title" x="320" y="270" text-anchor="middle" fill="#b9bcc4">?</text>
+      </g>
+      <g class="typed-window">
+        <rect x="90" y="30" width="460" height="360" rx="34" fill="#24262d"/>
+        <text class="typed-text" x="126" y="176"><tspan fill="#b59cff">#</tspan> Duck game</text>
+        <path d="M130 236H420M130 286H350" stroke="#5a5e6b" stroke-width="14" stroke-linecap="round"/>
+      </g>
+      <g class="seen-window">
+        <rect x="90" y="30" width="460" height="360" rx="34" fill="#fff"/>
+        <text class="window-title" x="124" y="180">Duck game</text>
+        <path d="M130 236H330M130 286H290" stroke="#b9bcc4" stroke-width="14" stroke-linecap="round"/>
+        <use href="#duck" x="350" y="206" width="170" height="167"/>
+      </g>
+      <path d="M90 92V64Q90 30 124 30H516Q550 30 550 64V92Z" fill="#b9bcc4"/>
+      <circle cx="130" cy="61" r="12" fill="#ff4438"/>
+      <circle cx="168" cy="61" r="12" fill="#ffd91a"/>
+      <circle cx="206" cy="61" r="12" fill="#4fdc6b"/>
+    </svg>
+    <div class="switch">
+      <button data-side="type" aria-pressed="false">Type</button>
+      <button data-side="see" aria-pressed="false">See</button>
+    </div>
+    <p class="quiet" aria-live="polite"></p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>How do you make a word bold?</h2>
+    <svg class="scene" viewBox="-40 -40 480 426" aria-hidden="true">
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="box-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <text class="box-word question-mark" x="203" y="330">?</text>
+      <text class="box-word hidden-word" x="203" y="325">duck</text>
+      <g class="flying-thing"><text class="flying-stars" x="22" y="190">**</text></g>
+      <g class="flying-thing"><text class="flying-stars" x="378" y="190">**</text></g>
+      <g class="box-lid"><use href="#box-lid"/></g>
+    </svg>
+    <div class="answers">
+      <button id="wrong-answer">DUCK</button>
+      <button id="right-answer">**duck**</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 70 400 316" role="img" aria-label="A happy duck in a box with a # sign on it">
+      <circle cx="200" cy="216" r="176"/>
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="happy-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <use class="label-sign" href="#hash" x="166" y="271" width="74" height="74"/>
+    </svg>
+    <h2><span translate="no">Markdown</span> = easy signs for pretty text</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../profile/index.html"><span>Next: What is a profile <span translate="no">README</span>?</span></a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>Most <span translate="no">README</span> files use <span translate="no">Markdown</span>. This page is not made by GitHub.</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>

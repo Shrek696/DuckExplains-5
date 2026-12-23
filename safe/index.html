@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck, the box, the bug and the signs
+  3. Home button   the way back to the start page
+  4. Card 1        Free coins! Run this now!
+  5. Card 2        Look first. Run later.
+  6. Card 3        What do you check?
+  7. Card 4        Good sign or bad sign?
+  8. Card 5        It says: turn off your antivirus. OK?
+  9. Card 6        Look first. Run later.
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change "What do you check?" and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Is this project safe? Spot the trap and find out in about 30 seconds.">
+  <meta name="theme-color" content="#000000">
+  <title>Is this project safe?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <g id="box-back">
+      <path class="box-inside" d="M72 204H328L360 246H40Z"/>
+      <path class="box-edge" d="M72 204H328L334 212H66Z"/>
+    </g>
+    <g id="box-front">
+      <path class="box-side" d="M40 240H360V366Q360 380 346 380H54Q40 380 40 366Z"/>
+      <path d="M40 336C130 356 270 356 360 336V366Q360 380 346 380H54Q40 380 40 366Z" fill="#000" opacity=".17"/>
+      <path class="box-edge" d="M34 240H366V252H34Z"/>
+      <path d="M130 278L272 272L275 338L133 344Z" fill="#fff"/>
+    </g>
+    <g id="box-lid">
+      <path class="box-edge" d="M72 200H328L372 238H28Z"/>
+      <path class="box-side" d="M28 238H372V268Q372 274 366 274H34Q28 274 28 268Z"/>
+      <path d="M28 262H372V268Q372 274 366 274H34Q28 274 28 268Z" fill="#000" opacity=".17"/>
+      <path d="M176 200H224L230 238V274H170V238Z" fill="#fff" opacity=".55"/>
+    </g>
+    <clipPath id="box-walls"><path d="M-400 -600H800V374H-400Z"/></clipPath>
+
+    <symbol id="code" viewBox="0 0 100 100">
+      <rect x="4" y="12" width="92" height="76" rx="12" fill="#3f8cff"/>
+      <path d="M4 32V24Q4 12 16 12H84Q96 12 96 24V32Z" fill="#fff" opacity=".45"/>
+      <path d="M34 46L20 60L34 74M66 46L80 60L66 74M55 43L45 77" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="readme" viewBox="0 0 100 100">
+      <path d="M26 4H62L84 26V88Q84 96 76 96H26Q18 96 18 88V12Q18 4 26 4Z" fill="#fff"/>
+      <path d="M62 4L84 26H68Q62 26 62 20Z" fill="#b9bcc4"/>
+      <path d="M31 40H60" stroke="#ff8352" stroke-width="10" stroke-linecap="round"/>
+      <path d="M30 58H71M30 70H71M30 82H54" stroke="#b9bcc4" stroke-width="6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="bug" viewBox="0 0 100 100">
+      <path d="M24 46L8 36M22 62L5 62M26 76L11 88M76 46L92 36M78 62L95 62M74 76L89 88M42 20L34 6M58 20L66 6" stroke="#ff8a8f" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="50" cy="30" r="17" fill="#0b0d14" stroke="#fff" stroke-width="3"/>
+      <circle cx="43" cy="26" r="5" fill="#fff"/>
+      <circle cx="57" cy="26" r="5" fill="#fff"/>
+      <path d="M50 36C70 36 80 48 80 64C80 82 66 93 50 93C34 93 20 82 20 64C20 48 30 36 50 36Z" fill="#ff4438"/>
+      <path d="M50 38V92" stroke="#0b0d14" stroke-width="4"/>
+      <circle cx="35" cy="56" r="6" fill="#0b0d14"/>
+      <circle cx="65" cy="56" r="6" fill="#0b0d14"/>
+      <circle cx="37" cy="76" r="5" fill="#0b0d14"/>
+      <circle cx="63" cy="76" r="5" fill="#0b0d14"/>
+    </symbol>
+    <symbol id="stop-sign" viewBox="0 0 100 100">
+      <path d="M31 4H69L96 31V69L69 96H31L4 69V31Z" fill="#ff4438" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text class="stop-word" x="50" y="61">STOP</text>
+    </symbol>
+    <symbol id="message" viewBox="0 0 100 100">
+      <path d="M26 4H62L84 26V88Q84 96 76 96H26Q18 96 18 88V12Q18 4 26 4Z" fill="#fff"/>
+      <path d="M62 4L84 26H68Q62 26 62 20Z" fill="#b9bcc4"/>
+      <path d="M31 40H60" stroke="#ff4438" stroke-width="10" stroke-linecap="round"/>
+      <path d="M30 58H71M30 70H71M30 82H54" stroke="#b9bcc4" stroke-width="6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="green-check" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#4fdc6b"/>
+      <path d="M29 52L44 67L72 35" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="red-cross" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#ff4438"/>
+      <path d="M34 34L66 66M66 34L34 66" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="coin" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#e09a00"/>
+      <circle cx="50" cy="48" r="43" fill="#ffd91a"/>
+      <circle cx="50" cy="48" r="33" fill="none" stroke="#e09a00" stroke-width="4"/>
+      <path d="M50 27L56 41L71 42L60 52L64 67L50 59L36 67L40 52L29 42L44 41Z" fill="#e09a00" stroke="#e09a00" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M15 40C18 27 26 18 37 14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+    </symbol>
+    <symbol id="magnifier" viewBox="0 0 100 100">
+      <path d="M64 64L90 90" stroke="#ff8a1f" stroke-width="15" stroke-linecap="round"/>
+      <circle cx="40" cy="40" r="31" fill="#3fd8ff" fill-opacity=".25" stroke="#fff" stroke-width="10"/>
+      <path d="M24 38C25 30 31 24 38 23" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: is this project safe?">
+
+  <section id="card-1">
+    <h1>Free&nbsp;coins! Run&nbsp;this now!</h1>
+    <svg class="scene" viewBox="40 0 320 270" aria-hidden="true">
+      <g class="gold-coin"><use href="#coin" x="85" y="20" width="230" height="230"/></g>
+      <g class="trap-bug"><use href="#bug" x="40" y="96" width="130" height="130"/></g>
+      <g class="trap-bug"><use href="#bug" x="128" y="4" width="144" height="144"/></g>
+      <g class="trap-bug"><use href="#bug" x="230" y="96" width="130" height="130"/></g>
+    </svg>
+    <button id="run-button">Run</button>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-2">
+    <h2>Look first. Run later.</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <use href="#box-back"/>
+      <use href="#box-front"/>
+      <text class="box-word question-mark" x="203" y="330">?</text>
+      <use href="#box-lid"/>
+      <g class="hopper"><use href="#duck" x="56" y="30" width="186" height="183"/></g>
+      <g class="found-bug">
+        <circle cx="203" cy="306" r="60" fill="#24262d"/>
+        <use href="#bug" x="161" y="264" width="84" height="84"/>
+      </g>
+      <g class="moving-glass"><use href="#magnifier" x="127" y="230" width="190" height="190"/></g>
+    </svg>
+    <button id="look-button">Look</button>
+    <p class="quiet" aria-live="polite"></p>
+  </section>
+
+  <section id="card-3">
+    <h2>What do you check?</h2>
+    <div class="big-paper">
+      <strong>Safe?</strong>
+      <button class="paper-line"><svg viewBox="0 -26 240 236" aria-hidden="true"><use href="#duck" y="-26" width="240" height="236"/></svg><b>Who made it?</b></button>
+      <button class="paper-line"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#code"/></svg><b>What does it do?</b></button>
+      <button class="paper-line"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 28L28 20M22 14L27 9A8.5 8.5 0 0 1 39 21L34 26M26 34L21 39A8.5 8.5 0 0 1 9 27L14 22" fill="none" stroke="#ff8352" stroke-width="6" stroke-linecap="round"/></svg><b>Is the link right?</b></button>
+    </div>
+    <p aria-live="polite">Tap the lines</p>
+  </section>
+
+  <section id="card-4">
+    <h2>Good sign or bad sign?</h2>
+    <svg class="scene" viewBox="10 20 620 386" aria-hidden="true">
+      <g transform="translate(120 20)">
+        <use href="#box-back"/>
+        <g clip-path="url(#box-walls)">
+          <g class="calm-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g>
+          <g class="bad-part"><use href="#bug" x="84" y="34" width="232" height="232"/></g>
+        </g>
+        <use href="#box-front"/>
+        <text class="box-word" x="203" y="325" translate="no">Repo</text>
+      </g>
+      <g class="good-part"><use href="#readme" x="44" y="62" width="140" height="140"/></g>
+      <g class="good-part"><use href="#green-check" x="474" y="66" width="124" height="124"/></g>
+      <g class="bad-part"><use href="#stop-sign" x="40" y="66" width="140" height="140"/></g>
+      <g class="bad-part"><use href="#red-cross" x="474" y="66" width="124" height="124"/></g>
+      <g class="visitor paint-blue"><use href="#duck" x="0" y="222" width="180" height="177"/></g>
+      <g transform="translate(640 0) scale(-1 1)">
+        <g class="visitor paint-purple"><use href="#duck" x="0" y="222" width="180" height="177"/></g>
+      </g>
+    </svg>
+    <div class="switch">
+      <button data-side="good" aria-pressed="false">Good</button>
+      <button data-side="bad" aria-pressed="false">Bad</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>It says: turn off your antivirus. OK?</h2>
+    <svg class="scene" viewBox="-40 -40 480 426" aria-hidden="true">
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="box-duck"><use href="#bug" x="86" y="44" width="228" height="228"/></g></g>
+      <use href="#box-front"/>
+      <text class="box-word question-mark" x="203" y="330">?</text>
+      <g class="hidden-word"><use href="#red-cross" x="168" y="272" width="70" height="70"/></g>
+      <g class="flying-thing"><use href="#stop-sign" x="300" y="-20" width="136" height="136"/></g>
+      <g class="flying-thing"><use href="#message" x="-36" y="-16" width="130" height="130"/></g>
+      <g class="box-lid"><use href="#box-lid"/></g>
+    </svg>
+    <div class="answers">
+      <button id="wrong-answer">Sure</button>
+      <button id="right-answer">No way</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 70 400 316" role="img" aria-label="A happy duck in a box with a green check on it">
+      <circle cx="200" cy="216" r="176"/>
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="happy-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <use href="#green-check" x="168" y="272" width="70" height="70"/>
+    </svg>
+    <h2>Look first. Run later.</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../index.html">All lessons</a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>No check is perfect. Not sure? Don’t run it. This page is not made by GitHub.</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>

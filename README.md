@@ -1,0 +1,94 @@
+![DuckExplains: GitHub for TikTok brains 5](assets/readme/banner.svg)
+
+## 👉 [Start here](https://shrek696.github.io/DuckExplains-5/)
+
+Tap. Swipe. Each lesson takes about 30 seconds.
+
+## What is this?
+
+Five tiny lessons for your first day on GitHub.
+Make a repo, make it pretty and stay safe.
+No long texts. You tap, and the duck shows you.
+
+## Who is it for?
+
+- You just made a GitHub account
+- You want a nice profile, but don't know how
+- You found a project and wonder if you can trust it
+
+Already a pro? Send it to a friend who isn't.
+
+## Why?
+
+GitHub was hard for me too.
+So I make these lessons to understand it myself.
+AI helps me build them.
+If they help you too, use them. They're free.
+
+## How it works
+
+| 1. Tap | 2. See what happens | 3. Get it |
+|---|---|---|
+| ![An empty floor to tap](assets/readme/step1.png) | ![A repo box with a duck in it stands on the floor](assets/readme/step2.png) | ![New repo = name it, fill it, done](assets/readme/step3.png) |
+
+## Don't want to click? Here's the short version
+
+**New repo** = name it, fill it, done
+
+![A duck in a repo box with the name duck-game](assets/readme/first-repo.png)
+
+**Markdown** = easy signs for pretty text
+
+![A note with a title, bold text, a list and a duck](assets/readme/markdown.png)
+
+**Profile README** = your front page
+
+![A duck on its own page says hi](assets/readme/profile.png)
+
+**Follow** people. **Star** or **watch** projects.
+
+![A bell rings over a repo and letters fly to a duck](assets/readme/follow.png)
+
+**Safe?** Look first. Run later.
+
+![A magnifying glass finds a bug in a box](assets/readme/safe.png)
+
+## Works on
+
+iPhone · Android · Windows · Mac · Linux
+
+In any modern browser. Nothing to download.
+
+## Is it safe?
+
+- No account
+- No ads
+- No tracking
+- 100% free
+- All the code is here, so anyone can check it
+
+## Lessons
+
+- [x] [How do I make a repo?](https://shrek696.github.io/DuckExplains-5/first-repo/)
+- [x] [What is Markdown?](https://shrek696.github.io/DuckExplains-5/markdown/)
+- [x] [What is a profile README?](https://shrek696.github.io/DuckExplains-5/profile/)
+- [x] [Follow, star or watch?](https://shrek696.github.io/DuckExplains-5/follow/)
+- [x] [Is this project safe?](https://shrek696.github.io/DuckExplains-5/safe/)
+
+## The other parts
+
+- [Part 1](https://shrek696.github.io/DuckExplains/): repo, fork, star, README
+  and commit
+- [Part 2](https://shrek696.github.io/DuckExplains-2/): Git, download, issue,
+  branch and pull request
+- [Part 3](https://shrek696.github.io/DuckExplains-3/): open source, license,
+  clone, green squares and secrets
+- [Part 4](https://shrek696.github.io/DuckExplains-4/): Pages, Projects, push
+  and pull, conflicts and Actions
+
+---
+
+Something wrong or hard to understand? Open an issue.
+
+Independent project. Not affiliated with GitHub or the projects it links to.
+MIT License.
